@@ -1,1 +1,1 @@
-Welcome to the registrar wiki! Hi from Bughunter 👍  (takeovered)
+Welcome to the registrar wiki!
